@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dtharp1s\\Downloads\\C#\\ch17-2\\ch17-1-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A97BC770-1EA5-475F-941F-4AFADCAA0B1E}|CustomerMaintenance\\CustomerMaintenance.csproj|c:\\users\\dtharp1s\\downloads\\c#\\ch17-2\\ch17-1-main\\customermaintenance\\customerdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A97BC770-1EA5-475F-941F-4AFADCAA0B1E}|CustomerMaintenance\\CustomerMaintenance.csproj|solutionrelative:customermaintenance\\customerdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A97BC770-1EA5-475F-941F-4AFADCAA0B1E}|CustomerMaintenance\\CustomerMaintenance.csproj|c:\\users\\dtharp1s\\downloads\\c#\\ch17-2\\ch17-1-main\\customermaintenance\\validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A97BC770-1EA5-475F-941F-4AFADCAA0B1E}|CustomerMaintenance\\CustomerMaintenance.csproj|solutionrelative:customermaintenance\\validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A97BC770-1EA5-475F-941F-4AFADCAA0B1E}|CustomerMaintenance\\CustomerMaintenance.csproj|c:\\users\\dtharp1s\\downloads\\c#\\ch17-2\\ch17-1-main\\customermaintenance\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A97BC770-1EA5-475F-941F-4AFADCAA0B1E}|CustomerMaintenance\\CustomerMaintenance.csproj|solutionrelative:customermaintenance\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A97BC770-1EA5-475F-941F-4AFADCAA0B1E}|CustomerMaintenance\\CustomerMaintenance.csproj|c:\\users\\dtharp1s\\downloads\\c#\\ch17-2\\ch17-1-main\\customermaintenance\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A97BC770-1EA5-475F-941F-4AFADCAA0B1E}|CustomerMaintenance\\CustomerMaintenance.csproj|solutionrelative:customermaintenance\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Validator.cs",
+              "DocumentMoniker": "C:\\Users\\dtharp1s\\Downloads\\C#\\ch17-2\\ch17-1-main\\CustomerMaintenance\\Validator.cs",
+              "RelativeDocumentMoniker": "CustomerMaintenance\\Validator.cs",
+              "ToolTip": "C:\\Users\\dtharp1s\\Downloads\\C#\\ch17-2\\ch17-1-main\\CustomerMaintenance\\Validator.cs",
+              "RelativeToolTip": "CustomerMaintenance\\Validator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:13:48.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dtharp1s\\Downloads\\C#\\ch17-2\\ch17-1-main\\CustomerMaintenance\\Program.cs",
+              "RelativeDocumentMoniker": "CustomerMaintenance\\Program.cs",
+              "ToolTip": "C:\\Users\\dtharp1s\\Downloads\\C#\\ch17-2\\ch17-1-main\\CustomerMaintenance\\Program.cs",
+              "RelativeToolTip": "CustomerMaintenance\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:13:41.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\dtharp1s\\Downloads\\C#\\ch17-2\\ch17-1-main\\CustomerMaintenance\\Customer.cs",
+              "RelativeDocumentMoniker": "CustomerMaintenance\\Customer.cs",
+              "ToolTip": "C:\\Users\\dtharp1s\\Downloads\\C#\\ch17-2\\ch17-1-main\\CustomerMaintenance\\Customer.cs",
+              "RelativeToolTip": "CustomerMaintenance\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:13:37.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerDB.cs",
+              "DocumentMoniker": "C:\\Users\\dtharp1s\\Downloads\\C#\\ch17-2\\ch17-1-main\\CustomerMaintenance\\CustomerDB.cs",
+              "RelativeDocumentMoniker": "CustomerMaintenance\\CustomerDB.cs",
+              "ToolTip": "C:\\Users\\dtharp1s\\Downloads\\C#\\ch17-2\\ch17-1-main\\CustomerMaintenance\\CustomerDB.cs",
+              "RelativeToolTip": "CustomerMaintenance\\CustomerDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:11:01.608Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
